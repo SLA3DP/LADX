@@ -1,6 +1,6 @@
-# SLA3DP-SLDX
+# SLA3DP-LADX
 
-It is developing SLDX, which uses a similar method to BondTech INDX. It uses a magnetic field coil to control temperature through an indirect induction method and an infrared sensor.
+It is developing LADX, which uses a similar method to BondTech INDX. It uses a magnetic field coil to control temperature through an indirect induction method and an infrared sensor.
 
 ## License
 
